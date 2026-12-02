@@ -1,0 +1,1549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Celebrating Esteemed Pastor Emmanuel Imongirie</title>
+
+  <meta
+    name="description"
+    content="Join us as we celebrate our highly Esteemed Pastor Emmanuel Imongirie on 5 December 2026."
+  >
+
+  <meta name="theme-color" content="#63c9f5">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+    /* =========================
+       GLOBAL STYLES
+    ========================= */
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --sky: #63c9f5;
+      --sky-light: #eaf8ff;
+      --blue: #0879b9;
+      --dark-blue: #063b61;
+      --gold: #d9a441;
+      --white: #ffffff;
+      --text: #55758b;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", sans-serif;
+      background: var(--sky-light);
+      color: var(--dark-blue);
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    a {
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* =========================
+       OPENING INVITATION
+    ========================= */
+
+    .opening {
+      min-height: 100vh;
+      min-height: 100svh;
+
+      position: relative;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      text-align: center;
+
+      padding: 100px 20px 80px;
+
+      overflow: hidden;
+
+      background-image:
+        url("assets/images/pastor-photo.jpg");
+
+      background-size: cover;
+      background-position: center 25%;
+      background-repeat: no-repeat;
+
+      color: white;
+    }
+
+    /* Blue background overlay */
+
+    .opening-overlay {
+      position: absolute;
+      inset: 0;
+
+      background:
+        linear-gradient(
+          180deg,
+          rgba(3, 36, 65, 0.30),
+          rgba(3, 36, 65, 0.75)
+        ),
+        linear-gradient(
+          135deg,
+          rgba(77, 190, 245, 0.35),
+          rgba(0, 91, 160, 0.35)
+        );
+
+      z-index: 1;
+    }
+
+    /* Opening content */
+
+    .opening-content {
+      position: relative;
+      z-index: 2;
+
+      width: 100%;
+      max-width: 750px;
+
+      animation: openingReveal 1.2s ease both;
+    }
+
+    /* Top invitation text */
+
+    .opening-top {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 15px;
+
+      margin-bottom: 35px;
+    }
+
+    .opening-top p {
+      font-size: 11px;
+      letter-spacing: 4px;
+      font-weight: 700;
+
+      color: #e4f7ff;
+    }
+
+    .decorative-line {
+      width: 35px;
+      height: 1px;
+
+      background: #e7c16b;
+    }
+
+    /* Celebration badge */
+
+    .opening-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 12px;
+
+      margin-bottom: 25px;
+
+      animation: gentleFloat 4s ease-in-out infinite;
+    }
+
+    .opening-badge span {
+      color: #e7c16b;
+      font-size: 16px;
+    }
+
+    .opening-badge small {
+      font-size: 10px;
+      letter-spacing: 3px;
+      font-weight: 700;
+
+      color: white;
+    }
+
+    /* Opening heading */
+
+    .opening h1 {
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(42px, 7vw, 82px);
+      line-height: 1.12;
+      font-weight: 600;
+
+      color: white;
+
+      margin-bottom: 25px;
+
+      text-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .opening h1 span {
+      color: #a9e8ff;
+      font-style: italic;
+    }
+
+    /* Pastor's name */
+
+    .opening-text {
+      font-size: 15px;
+      color: #e2f5ff;
+
+      margin-bottom: 12px;
+
+      letter-spacing: 1px;
+    }
+
+    .opening-pastor {
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(25px, 4vw, 42px);
+      font-weight: 600;
+
+      color: white;
+
+      line-height: 1.3;
+
+      margin-bottom: 30px;
+    }
+
+    /* Celebration date */
+
+    .opening-date {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 15px;
+
+      padding: 15px 25px;
+      margin-bottom: 35px;
+
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      border-radius: 15px;
+
+      background: rgba(255, 255, 255, 0.12);
+
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .opening-date > span {
+      font-family: "Playfair Display", serif;
+
+      font-size: 45px;
+      color: #e7c16b;
+
+      line-height: 1;
+    }
+
+    .opening-date div {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+
+      gap: 5px;
+    }
+
+    .opening-date strong {
+      font-size: 13px;
+      letter-spacing: 2px;
+      color: white;
+    }
+
+    .opening-date small {
+      font-size: 11px;
+      color: #d7f1ff;
+      letter-spacing: 1px;
+    }
+
+    /* Opening button */
+
+    .opening-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 15px;
+
+      width: fit-content;
+
+      margin: 0 auto;
+      padding: 16px 28px;
+
+      border-radius: 50px;
+
+      background: white;
+      color: #0879b9;
+
+      text-decoration: none;
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+
+      transition: all 0.3s ease;
+    }
+
+    .opening-button:hover {
+      background: #b9ecff;
+
+      transform: translateY(-5px);
+
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    .button-arrow {
+      font-size: 18px;
+
+      animation: arrowBounce 1.5s ease-in-out infinite;
+    }
+
+    /* Opening footer */
+
+    .opening-footer {
+      margin-top: 30px;
+
+      font-size: 11px;
+      letter-spacing: 1px;
+
+      color: #d8f2ff;
+
+      line-height: 1.7;
+    }
+
+    /* Scroll indicator */
+
+    .opening-scroll {
+      position: absolute;
+
+      bottom: 25px;
+      left: 50%;
+
+      transform: translateX(-50%);
+
+      z-index: 2;
+    }
+
+    .opening-scroll span {
+      display: block;
+
+      width: 22px;
+      height: 35px;
+
+      border: 1px solid rgba(255, 255, 255, 0.7);
+
+      border-radius: 20px;
+
+      position: relative;
+    }
+
+    .opening-scroll span::before {
+      content: "";
+
+      position: absolute;
+
+      top: 7px;
+      left: 50%;
+
+      width: 4px;
+      height: 7px;
+
+      background: white;
+
+      border-radius: 5px;
+
+      transform: translateX(-50%);
+
+      animation: scrollMove 1.5s infinite;
+    }
+
+    /* =========================
+       HERO SECTION
+    ========================= */
+
+    .hero {
+      min-height: 100vh;
+
+      position: relative;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      text-align: center;
+
+      padding: 100px 20px;
+
+      background:
+        radial-gradient(
+          circle at 80% 15%,
+          #ffffff 0,
+          transparent 25%
+        ),
+        linear-gradient(
+          145deg,
+          #b8ecff,
+          #69c9f5,
+          #dff7ff
+        );
+
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+
+      position: absolute;
+
+      border-radius: 50%;
+
+      border: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    .hero::before {
+      width: 450px;
+      height: 450px;
+
+      top: -180px;
+      right: -150px;
+    }
+
+    .hero::after {
+      width: 350px;
+      height: 350px;
+
+      bottom: -150px;
+      left: -100px;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+
+      max-width: 850px;
+
+      animation: fadeUp 1.2s ease;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 5px;
+      font-weight: 700;
+
+      color: var(--blue);
+
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(42px, 8vw, 90px);
+      line-height: 1.1;
+
+      color: var(--dark-blue);
+
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--blue);
+      font-style: italic;
+    }
+
+    .gold-line {
+      width: 80px;
+      height: 3px;
+
+      background: var(--gold);
+
+      margin: 30px auto;
+    }
+
+    .hero-invite {
+      font-size: 18px;
+      color: #285a7b;
+
+      margin-bottom: 15px;
+    }
+
+    .pastor-name {
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(28px, 5vw, 48px);
+      font-weight: 600;
+
+      color: var(--dark-blue);
+
+      margin-bottom: 25px;
+    }
+
+    .hero-date {
+      display: inline-block;
+
+      padding: 14px 28px;
+
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      border-radius: 50px;
+
+      background: rgba(255, 255, 255, 0.4);
+
+      font-weight: 700;
+      letter-spacing: 2px;
+
+      color: var(--dark-blue);
+    }
+
+    /* =========================
+       GENERAL SECTIONS
+    ========================= */
+
+    section:not(.opening) {
+      padding: 100px 20px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 4px;
+
+      color: var(--blue);
+
+      font-weight: 700;
+
+      margin-bottom: 20px;
+
+      text-align: center;
+    }
+
+    .section-title {
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(32px, 5vw, 52px);
+
+      text-align: center;
+
+      line-height: 1.3;
+
+      color: var(--dark-blue);
+    }
+
+    .section-title span {
+      color: var(--blue);
+      font-style: italic;
+    }
+
+    .description {
+      max-width: 650px;
+
+      margin: 25px auto 0;
+
+      text-align: center;
+
+      line-height: 1.9;
+
+      color: var(--text);
+
+      font-size: 16px;
+    }
+
+    /* =========================
+       INTRODUCTION
+    ========================= */
+
+    .intro {
+      background: white;
+      text-align: center;
+    }
+
+    .intro-decoration {
+      margin: 45px auto 0;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+
+      gap: 20px;
+    }
+
+    .intro-decoration span {
+      width: 50px;
+      height: 1px;
+
+      background: var(--gold);
+    }
+
+    .intro-decoration b {
+      font-family: "Playfair Display", serif;
+
+      font-size: 30px;
+
+      color: var(--gold);
+    }
+
+    /* =========================
+       PASTOR'S PHOTO
+    ========================= */
+
+    .photo-section {
+      background: linear-gradient(
+        180deg,
+        #eaf8ff,
+        #d3f0ff
+      );
+
+      text-align: center;
+    }
+
+    .photo-frame {
+      max-width: 500px;
+
+      margin: auto;
+      padding: 15px;
+
+      border: 1px solid var(--gold);
+
+      background: white;
+
+      border-radius: 12px;
+
+      box-shadow: 0 25px 60px rgba(8, 121, 185, 0.12);
+    }
+
+    .photo-frame img {
+      display: block;
+
+      width: 100%;
+      height: 520px;
+
+      object-fit: cover;
+
+      object-position: center top;
+
+      border-radius: 8px;
+    }
+
+    .photo-caption {
+      font-family: "Playfair Display", serif;
+
+      font-size: 24px;
+
+      padding: 25px 10px 15px;
+
+      color: var(--blue);
+    }
+
+    /* =========================
+       EVENT DETAILS
+    ========================= */
+
+    .details {
+      background: white;
+    }
+
+    .details-grid {
+      display: grid;
+
+      grid-template-columns: repeat(3, 1fr);
+
+      gap: 25px;
+
+      max-width: 1100px;
+
+      margin: 60px auto 0;
+    }
+
+    .detail {
+      padding: 40px 25px;
+
+      text-align: center;
+
+      border: 1px solid #d9effa;
+
+      border-radius: 18px;
+
+      background: linear-gradient(
+        145deg,
+        #ffffff,
+        #f0faff
+      );
+
+      transition: 0.3s;
+    }
+
+    .detail:hover {
+      transform: translateY(-8px);
+
+      box-shadow: 0 20px 40px rgba(8, 121, 185, 0.1);
+    }
+
+    .detail-number {
+      width: 45px;
+      height: 45px;
+
+      border-radius: 50%;
+
+      background: var(--sky-light);
+
+      color: var(--blue);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      margin: 0 auto 20px;
+
+      font-weight: 700;
+    }
+
+    .detail-title {
+      font-size: 11px;
+      letter-spacing: 3px;
+
+      color: var(--blue);
+
+      font-weight: 700;
+
+      margin-bottom: 15px;
+    }
+
+    .detail h3 {
+      font-family: "Playfair Display", serif;
+
+      font-size: 22px;
+      line-height: 1.6;
+
+      color: var(--dark-blue);
+    }
+
+    .map-button {
+      display: inline-block;
+
+      margin-top: 25px;
+      padding: 12px 20px;
+
+      border-radius: 30px;
+
+      background: var(--blue);
+      color: white;
+
+      text-decoration: none;
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+
+      transition: 0.3s;
+    }
+
+    .map-button:hover {
+      background: var(--dark-blue);
+      transform: translateY(-3px);
+    }
+
+    /* =========================
+       COUNTDOWN
+    ========================= */
+
+    .countdown-section {
+      background: linear-gradient(
+        135deg,
+        #d9f4ff,
+        #8bd9ff
+      );
+
+      text-align: center;
+    }
+
+    .countdown {
+      display: grid;
+
+      grid-template-columns: repeat(4, 1fr);
+
+      gap: 15px;
+
+      max-width: 700px;
+
+      margin: 55px auto 0;
+    }
+
+    .countdown-item {
+      padding: 30px 15px;
+
+      background: rgba(255, 255, 255, 0.65);
+
+      border: 1px solid rgba(255, 255, 255, 0.9);
+
+      border-radius: 15px;
+
+      box-shadow: 0 10px 30px rgba(8, 121, 185, 0.08);
+    }
+
+    .countdown-item span {
+      display: block;
+
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(30px, 5vw, 55px);
+
+      font-weight: 600;
+
+      color: var(--blue);
+    }
+
+    .countdown-item small {
+      display: block;
+
+      margin-top: 10px;
+
+      font-size: 10px;
+      letter-spacing: 2px;
+
+      font-weight: 700;
+
+      color: var(--text);
+    }
+
+    #countdown-message {
+      margin-top: 30px;
+
+      font-weight: 600;
+
+      color: var(--dark-blue);
+    }
+
+    /* =========================
+       RSVP
+    ========================= */
+
+    .rsvp {
+      background: white;
+      text-align: center;
+    }
+
+    .rsvp-button {
+      display: inline-block;
+
+      margin-top: 35px;
+      padding: 18px 35px;
+
+      border-radius: 50px;
+
+      background: #25d366;
+      color: white;
+
+      text-decoration: none;
+
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 1px;
+
+      transition: 0.3s;
+    }
+
+    .rsvp-button:hover {
+      transform: translateY(-4px);
+
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.25);
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+      padding: 70px 20px;
+
+      text-align: center;
+
+      background: var(--dark-blue);
+
+      color: white;
+    }
+
+    footer h2 {
+      font-family: "Playfair Display", serif;
+
+      font-size: clamp(28px, 5vw, 45px);
+
+      margin-bottom: 20px;
+    }
+
+    footer p {
+      color: #c4e9fa;
+      line-height: 1.8;
+    }
+
+    .footer-contact {
+      margin: 25px 0;
+      font-size: 15px;
+    }
+
+    footer .gold-line {
+      margin: 25px auto;
+    }
+
+    footer small {
+      color: #b3d9ed;
+      letter-spacing: 1px;
+    }
+
+    /* =========================
+       ANIMATIONS
+    ========================= */
+
+    @keyframes openingReveal {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-7px);
+      }
+    }
+
+    @keyframes arrowBounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(5px);
+      }
+    }
+
+    @keyframes scrollMove {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, 0);
+      }
+
+      50% {
+        opacity: 1;
+      }
+
+      100% {
+        opacity: 0;
+        transform: translate(-50%, 12px);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* =========================
+       TABLET RESPONSIVENESS
+    ========================= */
+
+    @media (max-width: 800px) {
+
+      .details-grid {
+        grid-template-columns: 1fr;
+
+        max-width: 500px;
+      }
+
+      .photo-frame img {
+        height: 420px;
+      }
+    }
+
+    /* =========================
+       MOBILE RESPONSIVENESS
+    ========================= */
+
+    @media (max-width: 600px) {
+
+      .opening {
+        min-height: 100vh;
+        min-height: 100svh;
+
+        padding: 80px 20px 70px;
+
+        background-position: center 20%;
+      }
+
+      .opening-top {
+        gap: 8px;
+
+        margin-bottom: 30px;
+      }
+
+      .opening-top p {
+        font-size: 9px;
+        letter-spacing: 2px;
+      }
+
+      .decorative-line {
+        width: 20px;
+      }
+
+      .opening-badge small {
+        font-size: 9px;
+        letter-spacing: 2px;
+      }
+
+      .opening h1 {
+        font-size: clamp(38px, 10vw, 55px);
+      }
+
+      .opening-pastor {
+        font-size: clamp(25px, 7vw, 34px);
+      }
+
+      .opening-date {
+        padding: 13px 20px;
+      }
+
+      .opening-date > span {
+        font-size: 38px;
+      }
+
+      .opening-button {
+        padding: 15px 22px;
+        font-size: 10px;
+      }
+
+      .opening-footer {
+        max-width: 280px;
+
+        margin: 25px auto 0;
+      }
+
+      .countdown {
+        gap: 8px;
+      }
+
+      .countdown-item {
+        padding: 22px 5px;
+      }
+
+      .countdown-item small {
+        font-size: 8px;
+        letter-spacing: 1px;
+      }
+
+      .hero-date {
+        font-size: 11px;
+        padding: 12px 18px;
+      }
+
+      .photo-frame img {
+        height: 350px;
+      }
+
+      section:not(.opening) {
+        padding: 75px 18px;
+      }
+    }
+
+    /* =========================
+       REDUCED MOTION
+    ========================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- =========================
+       OPENING INVITATION
+  ========================= -->
+
+  <section class="opening" id="opening">
+
+    <div class="opening-overlay"></div>
+
+    <div class="opening-content">
+
+      <div class="opening-top">
+        <span class="decorative-line"></span>
+
+        <p>YOU ARE CORDIALLY INVITED</p>
+
+        <span class="decorative-line"></span>
+      </div>
+
+      <div class="opening-badge">
+        <span>✦</span>
+
+        <small>A SPECIAL CELEBRATION</small>
+
+        <span>✦</span>
+      </div>
+
+      <h1>
+        Celebrating<br>
+        <span>Great Grace</span>
+      </h1>
+
+      <p class="opening-text">
+        Honouring our highly Esteemed Pastor
+      </p>
+
+      <h2 class="opening-pastor">
+        Emmanuel Imongirie
+      </h2>
+
+      <div class="opening-date">
+
+        <span>05</span>
+
+        <div>
+          <strong>DECEMBER</strong>
+          <small>2026 · 4:00 PM</small>
+        </div>
+
+      </div>
+
+      <a href="#hero" class="opening-button">
+
+        <span>EXPLORE INVITATION</span>
+
+        <span class="button-arrow">↓</span>
+
+      </a>
+
+      <p class="opening-footer">
+        A celebration of Great Grace & Extraordinary Impact
+      </p>
+
+    </div>
+
+    <div class="opening-scroll">
+      <span></span>
+    </div>
+
+  </section>
+
+  <!-- =========================
+       HERO
+  ========================= -->
+
+  <section class="hero" id="hero">
+
+    <div class="hero-content">
+
+      <p class="eyebrow">
+        CELEBRATING OUR HIGHLY ESTEEMED PASTOR
+      </p>
+
+      <h1>
+        Great Grace &<br>
+        <span>Extraordinary</span>
+      </h1>
+
+      <div class="gold-line"></div>
+
+      <p class="hero-invite">
+        Join us as we celebrate
+      </p>
+
+      <h2 class="pastor-name">
+        Esteemed Pastor<br>
+        Emmanuel Imongirie
+      </h2>
+
+      <div class="hero-date">
+        05 DECEMBER 2026
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       INTRODUCTION
+  ========================= -->
+
+  <section class="intro">
+
+    <p class="section-label">
+      A SPECIAL CELEBRATION
+    </p>
+
+    <h2 class="section-title">
+      Great Grace &<br>
+      <span>Extraordinary Pastor</span>
+    </h2>
+
+    <p class="description">
+
+      With gratitude and joy, we invite you to celebrate
+      a remarkable occasion in honour of our highly
+      Esteemed Pastor, Emmanuel Imongirie.
+
+      <br><br>
+
+      It is a special moment to appreciate a life of
+      grace, excellence, love and extraordinary impact.
+      We look forward to sharing this beautiful
+      celebration with you.
+
+    </p>
+
+    <div class="intro-decoration">
+      <span></span>
+      <b>✦</b>
+      <span></span>
+    </div>
+
+  </section>
+
+  <!-- =========================
+       PASTOR'S PHOTO
+  ========================= -->
+
+  <section class="photo-section">
+
+    <p class="section-label">
+      A LIFE OF GRACE
+    </p>
+
+    <h2 class="section-title">
+      Our Highly Esteemed<br>
+      <span>Pastor</span>
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <div class="photo-frame">
+
+      <img
+        src="assets/images/birthday-photo.jpg"
+        alt="Esteemed Pastor Emmanuel Imongirie"
+      >
+
+      <p class="photo-caption">
+        Esteemed Pastor Emmanuel Imongirie
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       EVENT DETAILS
+  ========================= -->
+
+  <section class="details">
+
+    <p class="section-label">
+      SAVE THE DATE
+    </p>
+
+    <h2 class="section-title">
+      The <span>Celebration</span>
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <div class="details-grid">
+
+      <!-- DATE -->
+
+      <div class="detail">
+
+        <div class="detail-number">01</div>
+
+        <p class="detail-title">DATE</p>
+
+        <h3>
+          Saturday<br>
+          5 December 2026
+        </h3>
+
+      </div>
+
+      <!-- TIME -->
+
+      <div class="detail">
+
+        <div class="detail-number">02</div>
+
+        <p class="detail-title">TIME</p>
+
+        <h3>
+          4:00 PM
+        </h3>
+
+      </div>
+
+      <!-- VENUE -->
+
+      <div class="detail">
+
+        <div class="detail-number">03</div>
+
+        <p class="detail-title">VENUE</p>
+
+        <h3>
+          GSV Plaza<br>
+          Opposite Side View<br>
+          Estate Gate 1
+        </h3>
+
+        <a
+          class="map-button"
+          href="https://www.google.com/maps/search/?api=1&query=GSV+Plaza+opposite+Side+View+Estate+Gate+1"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GET DIRECTIONS
+        </a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- =========================
+       COUNTDOWN
+  ========================= -->
+
+  <section class="countdown-section">
+
+    <p class="section-label">
+      THE MOMENT IS APPROACHING
+    </p>
+
+    <h2 class="section-title">
+      Counting Down to<br>
+      <span>Our Celebration</span>
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <div class="countdown">
+
+      <div class="countdown-item">
+        <span id="days">00</span>
+        <small>DAYS</small>
+      </div>
+
+      <div class="countdown-item">
+        <span id="hours">00</span>
+        <small>HOURS</small>
+      </div>
+
+      <div class="countdown-item">
+        <span id="minutes">00</span>
+        <small>MINUTES</small>
+      </div>
+
+      <div class="countdown-item">
+        <span id="seconds">00</span>
+        <small>SECONDS</small>
+      </div>
+
+    </div>
+
+    <p id="countdown-message">
+      We look forward to celebrating with you!
+    </p>
+
+  </section>
+
+  <!-- =========================
+       RSVP
+  ========================= -->
+
+  <section class="rsvp">
+
+    <p class="section-label">
+      WE WOULD LOVE TO HAVE YOU
+    </p>
+
+    <h2 class="section-title">
+      Your Presence<br>
+      <span>Means Everything</span>
+    </h2>
+
+    <p class="description">
+      Kindly confirm your attendance as we gather
+      to celebrate this special occasion with our
+      highly Esteemed Pastor.
+    </p>
+
+    <a
+      class="rsvp-button"
+      href="https://wa.me/2349050454468?text=Hello%2C%20I%20would%20like%20to%20RSVP%20for%20the%20celebration%20of%20Esteemed%20Pastor%20Emmanuel%20Imongirie%20on%205%20December%202026."
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      RSVP VIA WHATSAPP
+    </a>
+
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================= -->
+
+  <footer>
+
+    <h2>
+      Esteemed Pastor<br>
+      Emmanuel Imongirie
+    </h2>
+
+    <div class="gold-line"></div>
+
+    <p>
+      5 December 2026 · 4:00 PM
+    </p>
+
+    <p class="footer-contact">
+      WhatsApp: 09050454468
+    </p>
+
+    <div class="gold-line"></div>
+
+    <small>
+      A celebration of Great Grace & Extraordinary Impact.
+    </small>
+
+  </footer>
+
+  <!-- =========================
+       WORKING COUNTDOWN
+  ========================= -->
+
+  <script>
+
+    // Celebration date and time
+    // Nigeria time: UTC +1
+
+    const celebrationDate = new Date(
+      "2026-12-05T16:00:00+01:00"
+    ).getTime();
+
+    const daysElement = document.getElementById("days");
+    const hoursElement = document.getElementById("hours");
+    const minutesElement = document.getElementById("minutes");
+    const secondsElement = document.getElementById("seconds");
+
+    const messageElement = document.getElementById(
+      "countdown-message"
+    );
+
+    function updateCountdown() {
+
+      const now = Date.now();
+
+      const distance = celebrationDate - now;
+
+      if (distance <= 0) {
+
+        daysElement.textContent = "00";
+        hoursElement.textContent = "00";
+        minutesElement.textContent = "00";
+        secondsElement.textContent = "00";
+
+        messageElement.textContent =
+          "The celebration has begun! We look forward to seeing you.";
+
+        clearInterval(countdownInterval);
+
+        return;
+      }
+
+      const days = Math.floor(
+        distance / (1000 * 60 * 60 * 24)
+      );
+
+      const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24)) /
+        (1000 * 60 * 60)
+      );
+
+      const minutes = Math.floor(
+        (distance % (1000 * 60 * 60)) /
+        (1000 * 60)
+      );
+
+      const seconds = Math.floor(
+        (distance % (1000 * 60)) / 1000
+      );
+
+      daysElement.textContent = String(days).padStart(2, "0");
+
+      hoursElement.textContent = String(hours).padStart(2, "0");
+
+      minutesElement.textContent = String(minutes).padStart(2, "0");
+
+      secondsElement.textContent = String(seconds).padStart(2, "0");
+
+    }
+
+    // Start countdown immediately
+
+    updateCountdown();
+
+    // Update every second
+
+    const countdownInterval = setInterval(
+      updateCountdown,
+      1000
+    );
+
+  </script>
+
+</body>
+</html>
